@@ -1,0 +1,26 @@
+## Backend (.NET)
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+TestResults/
+*.trx
+coverage*/
+appsettings.*.local.json
+
+## Frontend (Node / Vite)
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.vscode/*
+!.vscode/extensions.json
+
+## Logs y sistema
+logs/
+*.log
+.DS_Store
+Thumbs.db
